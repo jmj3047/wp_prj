@@ -1,26 +1,28 @@
-# [빌딩앤파이터] D+1 리텐션에 따른 유저 분석용 데이터 셋 분석
+# [Building & Fighter] D+1 Retention User Dataset Analysis
 
-- 사용언어: BigQuery, PostgreSQL
-- 업무포지션: 데이터 추출, 리텐션 분석
-- 투입기간: 2022/12/08 → 2022/12/14
+> 🇰🇷 Korean version: [`korean` branch](https://github.com/jmj3047/wp_prj/blob/korean/wp_retention_analysis/wp_retention_analysis.md)
 
-## 👩‍🏫PROJECT 소개
+- **Stack:** BigQuery, PostgreSQL
+- **Role:** Data Extraction, Retention Analysis
+- **Period:** 2022/12/08 → 2022/12/14
 
-🗓️ **작업기간** : 2022.12
+## 👩‍🏫 Project Overview
 
-👨‍💻 **투입인원** : 2명
+🗓️ **Duration:** 2022.12
 
-📒 **주요업무** 
+👨‍💻 **Team Size:** 2 members
 
-- 유저들이 게임에서 이탈 하는 구간을 리텐션을 통해 분석
-- 사전예약 전환율, 리텐션, 인게임 진행정보, 이탈구간 현황등을 분석
-- 보고서 작성
+📒 **Key Responsibilities**
 
-🌱 **스킬 및 사용툴**
+- Identified key player drop-off stages using D+1 retention cohort analysis
+- Analyzed pre-registration conversion rates, retention curves, in-game progression milestones, and churn funnels
+- Prepared analytical summary report for stakeholders
 
-`PostgreSQL` `BigQuery` `Powerpoint`
+🌱 **Skills & Tools**
 
-## 🖌️Details
+`PostgreSQL` `BigQuery` `PowerPoint`
+
+## 🖌️ Details
 
 ![](wp_retention_analysis/IMG_2120.png)
 
